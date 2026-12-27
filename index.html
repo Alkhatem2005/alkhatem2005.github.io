@@ -3,11 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>موقعي</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
+  <title>الخاتم | موقعي الشخصي</title>
+  <style>
+    body { font-family: sans-serif; background: #0f172a; color: #e2e8f0; max-width: 600px; margin: auto; padding: 24px; }
+    h1 { color: #38bdf8; }
+    .card { background: #1e293b; border-radius: 12px; padding: 16px; margin: 12px 0; }
+    a { color: #38bdf8; }
+  </style>
 </head>
 <body>
-  <h1>موقعي الأول</h1>
+  <h1>الخاتم</h1>
+  <p>مبرمج مبتدئ، بتعلم على تيرمكس 📱</p>
+
+  <h2>مشاريعي</h2>
+  <div class="card"><b>dev</b><br>أداة لإنشاء وتشغيل المشاريع</div>
+  <div class="card"><b>check</b><br>فحص أمني للكود</div>
+  <div class="card"><b>scan</b><br>فحص إعدادات المواقع وتطبيقات APK</div>
+
+  <p><a href="https://github.com/alkhatem2005">حسابي في GitHub</a></p>
 </body>
 </html>
